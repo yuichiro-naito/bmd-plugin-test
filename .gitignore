@@ -1,0 +1,6 @@
+.depend*
+*.o
+*.pico
+bmd-plugin-test.8.gz
+libbmdplugin_test.so
+libbmdplugin_test.so.1
