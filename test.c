@@ -42,7 +42,7 @@ static int test_parse_config(nvlist_t *conf __unused, const char *key __unused,
     const char *val __unused)
 {
 
-	return 0;
+	return 1;
 }
 
 static void
